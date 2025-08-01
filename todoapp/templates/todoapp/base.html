@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo App</title>
+</head>
+<body>
+    <h1>Todo App</h1>
+    <a href="{% url 'task_create' %}">+ Add Task</a>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
